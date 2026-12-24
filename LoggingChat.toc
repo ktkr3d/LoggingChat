@@ -7,4 +7,3 @@
 ## IconTexture: Interface\Icons\Achievement_Reputation_Kirintor
 
 LoggingChat.lua
-
