@@ -1,9 +1,10 @@
-## Interface: 16001, 120005
+## Interface: 120107, 16000
 ## Title: LoggingChat
 ## Author: ktkr3d
-## Version: v0.1.2
+## Version: @project-version@
 ## Notes: LoggingChat is a chat addon.
 ## Category: Chat
 ## IconTexture: Interface\Icons\Achievement_Reputation_Kirintor
 
 LoggingChat.lua
+
